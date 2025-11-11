@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+        <record id="infs_oppourtunity_created_via_contact_form" model="mail.template">
+            <field name="name">Opportunity Created Notification</field>
+            <field name="model_id" ref="crm.model_crm_lead"></field>
+            <field name="subject">New Opportunity Created from the website contact form: {{
+                object.name
+                }}</field>
+            <field name="email_from">min@infinityitsuccess.com</field>
+            <field name="email_to">minpyaesone.dev@gmail.com</field>
+            <field name="body_html" type="html"><![CDATA[
+            <div style="margin: 0px; padding: 0px;">
+                <p style="margin: 0px; padding: 0px; font-size: 13px;">
+                    Hello,<br><br>
+                    A new opportunity has been created from the website contact form.<br>
+                    
+                    Please check the CRM system for more details.<br><br>
+                    Regards,<br>
+                    Your Website
+                </p>
+            </div>
+            ]]>
+        </field>
+        </record>
+</odoo>

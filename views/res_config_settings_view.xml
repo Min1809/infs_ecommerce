@@ -8,7 +8,11 @@
                 <div class="app_settings_block" string="Newsletter Settings" data-string="Newsletter Settings">
                     <h2>Newsletter Configuration</h2>
                     <group style="padding: 20px 40px;">
-                        <field name="newsletter_mailing_list_id"/>
+                        <field name="newsletter_mailing_list_id1"/>
+                        <field name="newsletter_mailing_list_id2"/>
+                        <field name="newsletter_mailing_list_id3"/>
+                        <field name="newsletter_mailing_list_id4"/>
+                        <field name="newsletter_mailing_list_id5"/>
                     </group>
                 </div>
             </xpath>
